@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Local Page Reader",
+  "version": "1.2.0",
+  "description": "Download the current page's HTML source, then open the local copy — a page you can keep. Works on Windows and Linux.",
+  "action": {
+    "default_title": "Open Local Copy",
+    "default_icon": {
+      "16": "icons/icon-128.png",
+      "48": "icons/icon-128.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "icons": {
+    "16": "icons/icon-128.png",
+    "48": "icons/icon-128.png",
+    "128": "icons/icon-128.png"
+  },
+  "commands": {
+    "save-page": {
+      "description": "Save the current page as a local copy and open it",
+      "suggested_key": {
+        "default": "Ctrl+Shift+L"
+      }
+    }
+  },
+  "permissions": ["activeTab", "downloads", "notifications"]
+}
